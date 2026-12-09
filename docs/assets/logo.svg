@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Retro Pong logo">
+<rect width="96" height="96" rx="22" fill="#050805"/>
+<rect x="16" y="30" width="7" height="30" fill="#34F060"/><rect x="73" y="38" width="7" height="30" fill="#34F060"/>
+<g fill="#34F060"><rect x="46" y="12" width="4" height="8"/><rect x="46" y="28" width="4" height="8"/><rect x="46" y="44" width="4" height="8"/><rect x="46" y="60" width="4" height="8"/><rect x="46" y="76" width="4" height="8"/></g>
+<rect x="56" y="46" width="7" height="7" fill="#E8FFE8"/><path d="M26 46 H52" stroke="#34F060" stroke-width="2" stroke-dasharray="2 4" opacity=".5"/>
+</svg>
