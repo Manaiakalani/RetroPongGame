@@ -1,6 +1,7 @@
-# Retro Pong
-
-Green-on-black pong in one HTML page. You play the left paddle. The computer plays the right. First to 5 wins. Paddle hits and walls play square-wave blips through the Web Audio API.
+<div align="center">
+  <h1>Retro Pong</h1>
+  <p>Green-on-black pong in one HTML page. You play the left paddle. The computer plays the right. First to 5 wins. Paddle hits and walls play square-wave blips through the Web Audio API.</p>
+</div>
 
 Move with W / S or the up and down arrow keys.
 
